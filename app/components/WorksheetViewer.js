@@ -754,7 +754,6 @@ function PagePanelFooter(){
         { toggleFullscreenButton }
         { togglePageViewButton }
         { togglePageVisibilityButton }
-        { moveButton }
         { (typeof currentWorksheetID == null) ? null : <NotesAboutWorksheetTextArea /> }
       </div>
       <div style={{display: "flex", gap: "8px"}}>
